@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unblocked Games Vault</title>
+    <meta
+      name="description"
+      content="A Poki-inspired collection of unblocked games with quick search, categories, and instant play links."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+
+    <header class="page-header">
+      <div class="brand-row">
+        <div class="brand-mark">UG</div>
+        <div>
+          <p class="eyebrow">Unblocked games hub</p>
+          <h1>Play Poki-style favorites instantly</h1>
+        </div>
+      </div>
+      <p class="header-copy">
+        Quick access to popular browser games with clean category filters and search.
+        Open any title in a new tab and start playing without downloads.
+      </p>
+    </header>
+
+    <main>
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow">Featured collection</p>
+          <h2>School-safe game launcher</h2>
+          <p class="hero-text">
+            Filter by genre, search titles, and jump straight to the most popular Poki-style games.
+            These links open the official game pages in a new tab.
+          </p>
+          <div class="hero-stats">
+            <div>
+              <strong id="gameCount">0</strong>
+              <span>games available</span>
+            </div>
+            <div>
+              <strong>Fresh</strong>
+              <span>web-first layout</span>
+            </div>
+          </div>
+        </div>
+        <img class="hero-art" src="https://images.unsplash.com/photo-1614256618492-0f6689edce3c?auto=format&fit=crop&w=800&q=80" alt="Arcade game artwork" />
+      </section>
+
+      <section class="browser-panel">
+        <div class="controls">
+          <label class="search-box" for="searchInput">
+            <span>🔎</span>
+            <input id="searchInput" type="text" placeholder="Search games, tags, or genres" />
+          </label>
+          <div id="filters" class="filters" aria-label="Game filters"></div>
+        </div>
+
+        <div id="gameGrid" class="game-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Links point to game pages for fast browser access. Games are hosted externally and open in a new tab.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
